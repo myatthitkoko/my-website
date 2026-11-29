@@ -16,10 +16,10 @@
     <header>
       <div class="directory">
         <a href="https://myatthitkoko.com">Home</a>
-        <a href="https://myatthitkoko.com/asuvpsg-elac/">Leadership</a>
-        <a href="https://myatthitkoko.com/books/">Hobbies</a>
-        <a href="https://myatthitkoko.com/blogs/">Blogs</a>
-        <a href="https://myatthitkoko.com/contact/">Contact</a>
+        <a href="https://myatthitkoko.com">Leadership</a>
+        <a href="https://myatthitkoko.com">Hobbies</a>
+        <a href="https://myatthitkoko.com">Blogs</a>
+        <a href="https://myatthitkoko.com">Contact</a>
       </div>
       <p id="time"></p>
       <div class="icons">
@@ -28,21 +28,23 @@
         <img src="https://myatthitkoko.com/images/battery-twotone-50-svgrepo-com.svg" alt="vector icon of battery percentage"/>
       </div>
     </header>
+      <!--
     <div class="clock-container">
-    <div class="iframe-wrapper">
-        <iframe class="clock"
-            src="https://myatthitkoko.com/projects/midnights/"
-            title="Midnight Clock">
-        </iframe>
-    </div>
+      <div class="iframe-wrapper">
+          <iframe class="clock"
+              src="https://myatthitkoko.com/projects/midnights/"
+              title="Midnight Clock">
+          </iframe>
+      </div>
 
-    <div class="iframe-wrapper">
-        <iframe class="calendar"
-            src="https://calendar-mtkk.vercel.app/"
-            title="WandaVision Calendar">
-        </iframe>
+      <div class="iframe-wrapper">
+          <iframe class="calendar"
+              src="https://calendar-mtkk.vercel.app/"
+              title="WandaVision Calendar">
+          </iframe>
+      </div>
     </div>
-</div>
+    -->
       <div class="desktop-control">
         <div class="deskapps">
           <div class="apps">
@@ -74,7 +76,7 @@
           </a>
           
         </div> <!-- apps -->
-        <div class="apps">
+        <div class="apps apps2">
           <a href="https://calendar-mtkk.vercel.app/">
             <div class="img-container">
               <img src="https://myatthitkoko.com/images/calendar-svgrepo-com.svg" alt="calendar app"/>
@@ -108,23 +110,54 @@
         </div>
       </div>
     </main>
-    <footer>
-      <a href="https://myatthitkoko.com">Main Page&rarr;</a>
-      <a href="https://myatthitkoko.com/projects/featured/">View Featured Projects&rarr;</a>
-    </footer>
+    <div class="footer-wrapper">
+      <footer>
+        <div class="apps">
+            <a href="https://myatthitkoko.com">
+              <div class="img-container" style="background: #303445; border-radius: 15px;">
+                <img src="https://myatthitkoko.com/images/home-svgrepo-com.svg" alt="home button"/>
+                <figcaption>Calendar</figcaption>
+              </div>
+            </a>
+    
+            <a href="https://myatthitkoko.com/contact/">
+              <div class="img-container" style="background: #303445; border-radius: 15px;">
+                <img src="https://myatthitkoko.com/images/email-envelope-mail-svgrepo-com.svg
+  " alt="contact button" style="filter: invert(1);" />
+                <figcaption>TicTacToe</figcaption>
+              </div>
+            </a>
+          </div>
+        <div class="apps apps2">
+            <a href="https://calendar-mtkk.vercel.app/">
+              <div class="img-container">
+                <img src="https://myatthitkoko.com/images/calendar-svgrepo-com.svg" alt="calendar app"/>
+                <figcaption>Calendar</figcaption>
+              </div>
+            </a>
+    
+            <a href="https://tic-tac-toe-mtkk.vercel.app/">
+              <div class="img-container">
+                <img src="https://myatthitkoko.com/images/tic-tac-toe-svgrepo-com.svg" alt="tic-tac-toe game"/>
+                <figcaption>TicTacToe</figcaption>
+              </div>
+            </a>
+    
+            <div class="img-container">
+              <div class="folder">
+                <a href="https://myatthitkoko.com/projects/featured/">&rarr;</a>
+              </div>
+              <figcaption>Favorites</figcaption>
+            </div>
+            
+          </div> <!-- apps -->
+      </footer>
+    </div>
 	<script>
 		function updateTime() {
 		  let time = document.getElementById("time");
 		  time.innerHTML = new Date().toLocaleTimeString([], {hour: "2-digit", minute: "2-digit", hour12: false});
 		}
-		
-		function muteAllMedia() {
-		  document.querySelectorAll('audio, video').forEach(element => {
-		    element.muted = true;
-		  });
-		}
-		
-		window.addEventListener('load', muteAllMedia);
 		
 		updateTime();
 		setInterval(updateTime, 60000);
