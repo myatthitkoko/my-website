@@ -1,5 +1,6 @@
 * {
     box-sizing: border-box;
+    border: red solid 1px;
 }
 /*
 .clock-container {
@@ -114,6 +115,12 @@ footer {
   position: fixed;
   width: calc(100vw - 60px);
   bottom: 0;
+}
+
+.footer-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
 }
 
 .apps a {
@@ -248,12 +255,6 @@ footer .apps figcaption {
   footer .apps {
     display: flex;
     width: auto;
-  }
-
-  .footer-wrapper {
-    width: 100%;
-    display: flex;
-    justify-content: center;
   }
 
   .desktop-control {
