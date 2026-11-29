@@ -77,12 +77,13 @@
           
         </div> <!-- apps -->
         <div class="apps apps2">
-          <a href="https://calendar-mtkk.vercel.app/">
-            <div class="img-container">
-              <img src="https://myatthitkoko.com/images/calendar-svgrepo-com.svg" alt="calendar app"/>
-              <figcaption>Calendar</figcaption>
+          <div class="img-container">
+            <div class="folder" style="background: #303445; border-radius: 15px;">
+              <a href="https://calendar-mtkk.vercel.app/" class="week"></a>
+              <a class="day"></a>
             </div>
-          </a>
+            <figcaption>Calendar</figcaption>
+          </div>
   
           <a href="https://tic-tac-toe-mtkk.vercel.app/">
             <div class="img-container">
@@ -106,8 +107,8 @@
         <div class="note-widget">
           <h1>Projects by Myat Thit Ko Ko</h1>
           <hr/>
-          <p>Hi. Click on each app icon to see my live demo of my small web projects.</p>
-		  <p>For more ambitious projects, click the arrow on the Favorites folder.</p>
+          <p>Hi. Click on each app icon to see live demo of my small web projects.</p>
+          <p>For more ambitious projects, click the arrow on the Favorites folder.</p>
         </div>
       </div>
     </main>
@@ -117,7 +118,7 @@
             <a href="https://myatthitkoko.com">
               <div class="img-container" style="background: #303445; border-radius: 15px;">
                 <img src="https://myatthitkoko.com/images/home-svgrepo-com.svg" alt="home button"/>
-                <figcaption>Calendar</figcaption>
+                <figcaption>Home</figcaption>
               </div>
             </a>
     
@@ -125,17 +126,18 @@
               <div class="img-container" style="background: #303445; border-radius: 15px;">
                 <img src="https://myatthitkoko.com/images/email-envelope-mail-svgrepo-com.svg
   " alt="contact button" style="filter: invert(1);" />
-                <figcaption>TicTacToe</figcaption>
+                <figcaption>Contact</figcaption>
               </div>
             </a>
           </div>
         <div class="apps apps2">
-            <a href="https://calendar-mtkk.vercel.app/">
-              <div class="img-container">
-                <img src="https://myatthitkoko.com/images/calendar-svgrepo-com.svg" alt="calendar app"/>
-                <figcaption>Calendar</figcaption>
+            <div class="img-container">
+              <div class="folder" style="background: #303445; border-radius: 15px;">
+                <a href="https://calendar-mtkk.vercel.app/" class="week"></a>
+                <a class="day"></a>
               </div>
-            </a>
+              <figcaption>Calendar</figcaption>
+            </div>
     
             <a href="https://tic-tac-toe-mtkk.vercel.app/">
               <div class="img-container">
@@ -155,6 +157,21 @@
       </footer>
     </div>
 	<script>
+		let days = document.querySelectorAll(".day");
+
+		days.forEach(day => {
+		  day.textContent = new Date().toLocaleDateString([], {
+		    day: "2-digit"
+		  });
+		});
+		
+		let weeks = document.querySelectorAll(".week");
+		
+		weeks.forEach(week => {
+		  week.textContent = new Date().toLocaleDateString('en-US', {weekday: 'short'});
+		});
+		
+		
 		function updateTime() {
 		  let time = document.getElementById("time");
 		  time.innerHTML = new Date().toLocaleTimeString([], {hour: "2-digit", minute: "2-digit", hour12: false});
