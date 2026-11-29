@@ -95,6 +95,7 @@ header .icons img {
   margin: calc(calc(100vw - 312px) / 4) auto;
 }
 
+
 .apps figcaption {
   color: white;
   mix-blend-mode: difference;
@@ -139,6 +140,7 @@ footer .apps figcaption {
   background: white;
   padding: 20px;
   border-radius: 30px;
+  height: min-content;
 }
 
 .note-widget p {
@@ -165,6 +167,12 @@ footer .apps figcaption {
 
 .directory {
   display: none;
+}
+
+.folder .week {
+  color: red;
+  font-size: 14px;
+  font-weight: bold;
 }
 
 @media (min-width: 768px) {
@@ -248,11 +256,6 @@ footer .apps figcaption {
     justify-content: center;
   }
 
-  .folder:hover {
-    color: yellow;
-    border: yellow solid 1px;
-  }
-
   .desktop-control {
     display: flex;
     justify-content: space-between;
@@ -261,7 +264,6 @@ footer .apps figcaption {
 
   .note-widget {
     width: 400px;
-    height: 200px;
     margin: 40px 130px;
   }
 
