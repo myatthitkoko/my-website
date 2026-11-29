@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link href="https://fonts.cdnfonts.com/css/glacial-indifference-2" rel="stylesheet">
+    <link href="/styleSheets/new-contact.css" rel="stylesheet" type="text/css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Myat Thit Ko Ko</title>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Oranienbaum&display=swap');
+    </style>
+    <script type="application/ld+json">
+				{
+					"@context": "https://schema.org",
+					"@graph": 
+					[
+						{
+							"@type": "ContactPage",
+							"name": "Contact",
+							"url": "https://myatthitkoko.com/contact/"
+						},
+						{
+							"@type": "BreadcrumbList",
+							"itemListElement": 
+							[
+								{
+									"@type": "ListItem",
+									"position": 1,
+									"name": "Home",
+									"item": "https://myatthitkoko.com"
+								},
+								{
+									"@type": "ListItem",
+									"position": 2,
+									"name": "Contact",
+									"item": "https://myatthitkoko.com/contact/"
+								}
+							]
+						}
+					]
+				}
+			</script>
+  </head>
+  <body>
+    <header>
+        <div>
+          <input type="checkbox" id="nav-toggle" class="nav-toggle">
+				<nav data-nosnippet>
+          <label for="nav-toggle" class="nav-toggle-label">
+          <span><img src="https://myatthitkoko.com/images/cross-svgrepo-com.svg"/></span>
+        </label>
+					<ul>
+						<li>
+							<a href="/contact">
+								CONTACT
+							</a>
+						</li>
+						<li>
+							<a href="/books/">
+								HOBBIES
+							</a>
+						</li>
+						<li>
+							<a href="/projects/">
+								PROJECTS
+							</a>
+						</li>
+						<li>
+							<a href="/asuvpsg-elac/">
+								LEADERSHIP
+							</a>
+						</li>
+            <li>
+							<a href="/blogs/">
+								BLOGS
+							</a>
+						</li>
+						<li>
+							<a href="/">
+								HOME
+							</a>
+						</li>
+					</ul>
+				</nav>
+        <label for="nav-toggle" class="nav-toggle-label">
+          <span><img src="https://myatthitkoko.com/images/hamburger-menu-svgrepo-com.svg"/><figcaption>Explore</figcaption></span>
+        </label>
+        </div>
+        <a href="https://myatthitkoko.com"><h1>MYAT THIT KO KO</h1></a>
+        <a class="contact-tag" href="https://myatthitkoko.com/contact/"><img src="https://myatthitkoko.com/images/email-envelope-mail-svgrepo-com.svg"/><figcaption>Contact</figcaption></a>
+      </header>
+    <div class="Banner">
+				<img src="https://myatthitkoko.com/images/soCal.jpeg" alt="picture of palm trees">
+				<div class="circle">
+          <div class="circle-text">
+            <h2>Let's Connect</h2>
+          </div>
+				</div>
+			</div>
+    <main>
+      <div class="grouped-group">
+          <div class="box">
+            <h3>East Los Angeles College Students</h3>
+            <hr/>
+            <p>If you're looking to share experiences, discuss campus initiatives, or explore ways to make a difference, I'd love to hear from you. Please reach out to me via the college email.</p>
+            <a href="mailto:asuvpsg@elac.edu" target="_blank">asuvpsg@elac.edu</a>
+          </div>
+        <div class="box">
+          <h3>Freelance Projects & Collaboration</h3>
+          <hr/>
+        <p>I'm always open to exploring ideas and working with others to build something meaningful. For business inquiries, please reach out to me via the following email.</p>
+        <a href="mailto:contact@myatthitkoko.com" target="_blank">contact@myatthitkoko.com</a>
+        </div>
+      </div>
+      <section id="form-area">
+        <div>
+          <div class="arrow-container">
+          <img src="https://myatthitkoko.com/images/Arrow-removebg-preview.png" alt="arrow pointing"/>
+        </div>
+          <h2>Leave a Message</h2>
+      <p>Please provide your contact information and message in the form. I will get back to you shortly.</p>
+        </div>
+      <form action="https://formspree.io/f/xeepoppd" method="POST">
+                    <p>Name</p>
+                    <div class="name">
+                        <div class="group">
+                            <input id="first-name" type="text" name="first-name" required/>
+                            <label for="first-name">First Name <span class="accent2">(required)</span></label>
+                        </div>
+                        <div class="group">
+                            <input id="last-name" type="text" name="last-name" required/>
+                            <label for="last-name">Last Name <span class="accent2">(required)</span></label>
+                        </div>
+                    </div>
+                    <div class="group">
+                        <input id="mail" type="email" name="email" required/>
+                        <label for="mail">Email <span class="accent2">(required)</span></label>
+                    </div>
+                    <div class="group">
+                        <input type="tel" id="phone" name="phone" class="glass"  pattern="^\+?[0-9\s\-\(\)]{7,16}$"/>
+                        <label for="phone">Phone Number <span class="accent2"></span></label>
+                    </div>
+                    
+                    
+                    <p>Message <span class="accent2">(required)</span></p>
+                    <div class="group">
+        		      <textarea class="glass" id="comments" name="comments" rows="3" col="33"></textarea>
+                    </div>
+                    <p>Self-Identification</p>
+                    <label for="package">
+    <span class="accent2">Which best describes you?</span>
+</label>
+
+<select name="package" id="package" required>
+    <option value="" disabled selected hidden>Select an option</option>
+    <option value="student">College Student</option>
+    <option value="student-leader">Student Government / Organization Leader</option>
+    <option value="faculty">Faculty / Staff</option>
+    <option value="colleague">Colleague / Coworker</option>
+    <option value="business">Business Owner / Representative</option>
+    <option value="organization">Organization / Community Representative</option>
+    <option value="other">Other</option>
+</select>
+                    <div class="group">
+                        <button>Send</button>
+                    </div>
+                </form>
+      </section>
+    </main>
+    <footer>
+      <h3>Myat Thit Ko Ko<span class="smaller">Los Angeles, CA</span></h3>
+      <hr/>
+      <div class="socials">
+					<a href="https://www.linkedin.com/in/myatthitkoko"><img src="https://myatthitkoko.com/images/linkedin.png" alt="LinkedIn icon"></a>
+					<a href="https://github.com/myatthitkoko"><img src="https://myatthitkoko.com/images/github.png" alt="GitHub icon"></a>
+					<a href="https://www.youtube.com/@myatthitkoko"><img src="https://myatthitkoko.com/images/youtube.png" alt="YouTube icon"></a>
+        <a href="https://www.facebook.com/myatthitkoko"><img src="https://myatthitkoko.com/images/facebook-svgrepo-com.svg" alt="Facebook icon"></a>
+        <a href="https://www.instagram.com/not_ur_myat_thit/"><img src="https://myatthitkoko.com/images/instagram-svgrepo-com.svg" alt="Instagram icon"></a>
+        <a href="https://www.duolingo.com/profile/myatthitkoko"><img src="https://myatthitkoko.com/images/duolingo-svgrepo-com.svg" alt="Duolingo icon"></a>
+				</div>
+    </footer>
+  </body>
+</html>
