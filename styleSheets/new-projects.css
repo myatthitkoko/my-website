@@ -80,12 +80,20 @@ header .icons img {
   font-size: 24px;
 }
 
-.apps {
+.apps, .apps2 {
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin: calc(calc(100vw - 312px) / 4) auto;
-} 
+}
+
+.apps {
+  margin: 0;
+}
+
+.apps2 {
+  margin: calc(calc(100vw - 312px) / 4) auto;
+}
 
 .apps figcaption {
   color: white;
