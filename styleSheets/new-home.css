@@ -393,10 +393,10 @@ nav label {
   
   nav ul li:hover {
     text-shadow:
-    0 0 5px red,
-    0 0 10px red,
-    0 0 20px red,
-    0 0 40px red;
+    0 0 5px black,
+    0 0 10px black,
+    0 0 20px black,
+    0 0 40px black;
   }
   
 }
