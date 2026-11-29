@@ -179,10 +179,10 @@ footer img {
 
   nav ul li:hover {
     text-shadow:
-      0 0 5px red,
-      0 0 10px red,
-      0 0 20px red,
-      0 0 40px red;
+      0 0 5px black,
+      0 0 10px black,
+      0 0 20px black,
+      0 0 40px black;
   }
 }
 
@@ -313,6 +313,7 @@ form {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 50px;
+    margin: 100px auto;
   }
 
   #form-area div {
@@ -327,6 +328,7 @@ form {
     display: flex;
     gap: 30px;
     align-items: center;
+    margin: 100px auto;
   }
 
   button:hover {
